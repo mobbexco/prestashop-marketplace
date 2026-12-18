@@ -2,7 +2,9 @@
 
 namespace Mobbex\PS\Marketplace\Models;
 
-class Transaction extends \Mobbex\PS\Checkout\Models\AbstractModel
+require_once __DIR__ . '/BaseModel.php';
+
+class Transaction extends BaseModel
 {
     public $id;
     public $payment_id;
