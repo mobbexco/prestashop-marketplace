@@ -1,6 +1,6 @@
 #!/bin/sh
 
-VER="1.2.2"
+VER="1.2.3"
 
 # Unified Version
 PRESTAV="1.6-8.2"

@@ -2,7 +2,9 @@
 
 namespace Mobbex\PS\Marketplace\Models;
 
-class Vendor extends \Mobbex\PS\Checkout\Models\AbstractModel
+require_once __DIR__ . '/BaseModel.php';
+
+class Vendor extends BaseModel
 {
     public $id;
     public $uid;

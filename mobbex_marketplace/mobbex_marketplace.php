@@ -6,7 +6,7 @@
  * Main file of the module
  *
  * @author  Mobbex Co <admin@mobbex.com>
- * @version 1.2.2
+ * @version 1.2.3
  * @see     PaymentModuleCore
  */
 
@@ -35,6 +35,7 @@ class Mobbex_Marketplace extends Module
         require_once _PS_MODULE_DIR_ . 'mobbex/Models/Config.php';
         require_once _PS_MODULE_DIR_ . 'mobbex/Models/Logger.php';
         require_once _PS_MODULE_DIR_ . 'mobbex_marketplace/Models/Helper.php';
+        require_once _PS_MODULE_DIR_ . 'mobbex_marketplace/Models/BaseModel.php';
         require_once _PS_MODULE_DIR_ . 'mobbex_marketplace/Models/Vendor.php';
         require_once _PS_MODULE_DIR_ . 'mobbex_marketplace/Models/Transaction.php';
 
@@ -71,7 +72,7 @@ class Mobbex_Marketplace extends Module
             return false;
         }
 
-        if (!Module::isInstalled('mobbex') && !Module::isEnabled('mobbex')){
+        if (!Module::isInstalled('mobbex') || !Module::isEnabled('mobbex')){
             $this->_errors[] = $this->l('Requires Mobbex Webpay module ') . $this->l('on your server to install this module.');
             return false;
         }
